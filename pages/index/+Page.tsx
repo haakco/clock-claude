@@ -91,7 +91,10 @@ export default function Page() {
 
       {/* Footer */}
       <footer className="text-center py-4 text-sm opacity-50" style={{ color: colors.secondary }}>
-        Learn to Tell Time - Made with love for kids
+        Learn to Tell Time - Made with love for kids by{" "}
+        <a className="underline" href="https://haak.co/">
+          HaakCo
+        </a>
       </footer>
     </div>
   );
